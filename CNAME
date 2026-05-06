@@ -1,0 +1,17 @@
+# CNAME - Arquivo de domínio personalizado para GitHub Pages
+# Descomente e adicione seu domínio
+
+# Exemplo:
+# seu-dominio.com
+# www.seu-dominio.com
+
+# Ou para subdomínio:
+# fisioterapia.seu-dominio.com
+
+# Após adicionar um domínio, você precisará:
+# 1. Configurar DNS records no seu provedor
+# 2. Apontá-los para o IP do GitHub Pages
+# 3. Ativar HTTPS em Settings > GitHub Pages
+
+# Para mais informações:
+# https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site

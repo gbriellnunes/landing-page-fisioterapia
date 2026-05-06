@@ -1,0 +1,41 @@
+# VitalCare Fisioterapia - robots.txt
+# Diretivas para mecanismos de busca
+
+# Permitir todos os bots
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+
+# Especificar localização do sitemap
+Sitemap: https://seu-dominio.com/sitemap.xml
+
+# Google Bot
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Bing Bot
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+# Yandex Bot
+User-agent: YandexBot
+Allow: /
+
+# Bloquear bots maliciosos
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# Protocolo de acesso
+Disallow: /*.json$
+Disallow: /*.pdf$
+Disallow: /*.zip$

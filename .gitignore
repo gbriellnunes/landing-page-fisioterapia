@@ -1,0 +1,68 @@
+# Dependências
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Ambientes
+.env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build
+dist/
+build/
+*.min.js
+*.min.css
+
+# Cache
+.cache/
+*.tmp
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode
+.idea
+*.sublime-project
+*.sublime-workspace
+
+# IDE settings
+.eclipse
+.project
+.pydevproject
+
+# Logs
+logs/
+*.log
+
+# Temp
+temp/
+tmp/
+
+# Configurações sensíveis
+config/
+private/
+
+# Backup
+*.backup
+*.bak
+
+# Teste coverage
+coverage/
+.coverage
+
+# OS
+.AppleDouble
+.LSOverride
+Icon
+ehthumbs.db

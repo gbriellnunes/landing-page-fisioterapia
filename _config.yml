@@ -1,0 +1,53 @@
+# GitHub Pages Configuration
+# _config.yml
+
+# Site settings
+title: VitalCare Fisioterapia
+description: Clínica de Fisioterapia Moderna e Profissional em São Paulo
+url: "https://seu-usuario.github.io"
+baseurl: "/landing-page-fisioterapia"
+
+# Theme
+theme: jekyll-default
+
+# Markdown processor
+markdown: kramdown
+
+# Sass conversion
+sass:
+  style: compressed
+
+# Build settings
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - README.md
+  - .gitignore
+  - LICENSE
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# SEO Plugin
+social:
+  name: VitalCare Fisioterapia
+  links:
+    - https://www.facebook.com/vitalcare
+    - https://www.instagram.com/vitalcare
+    - https://www.linkedin.com/company/vitalcare
+
+# Output
+output_dir: _site
+
+# Permalink structure
+permalink: /:categories/:year/:month/:day/:title:output_ext
+
+# Encoding
+encoding: utf-8
+
+# Timezone
+timezone: America/Sao_Paulo

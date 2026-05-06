@@ -1,0 +1,52 @@
+{
+  "name": "vitalcare-fisioterapia-landing",
+  "version": "1.0.0",
+  "description": "Landing page moderna para clínica de fisioterapia",
+  "main": "index.html",
+  "author": "Seu Nome",
+  "license": "MIT",
+  "scripts": {
+    "start": "live-server",
+    "server": "python -m http.server 8000",
+    "minify-css": "cssnano css/style.css -o dist/style.min.css",
+    "minify-js": "terser js/script.js -o dist/script.min.js",
+    "minify": "npm run minify-css && npm run minify-js",
+    "lint": "eslint js/",
+    "test": "echo \"No tests configured yet\"",
+    "validate-html": "html-validate index.html",
+    "validate-css": "csslint css/style.css",
+    "lighthouse": "lighthouse index.html --view",
+    "clean": "rm -rf dist/ node_modules/ package-lock.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seu-usuario/vitalcare-fisioterapia-landing.git"
+  },
+  "keywords": [
+    "fisioterapia",
+    "landing-page",
+    "responsive",
+    "html5",
+    "css3",
+    "javascript"
+  ],
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "cssnano-cli": "^3.0.0",
+    "terser": "^5.16.0",
+    "eslint": "^8.40.0",
+    "html-validate": "^8.4.0",
+    "csslint": "^1.0.5",
+    "lighthouse": "^9.6.0"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

@@ -1,0 +1,140 @@
+<!-- 
+    VitalCare Fisioterapia - Google Analytics & Tracking
+    
+    Instruções:
+    1. Copiar este arquivo e salvar como analytics.html
+    2. Ou copiar o código do Google Analytics e adicionar antes de </body> no index.html
+    3. Substituir GA_MEASUREMENT_ID pelo seu ID real
+    
+    Obtendo seu Google Analytics ID:
+    1. Ir para https://analytics.google.com/
+    2. Criar uma propriedade
+    3. Copiar o Measurement ID (formato: G-XXXXXXXXXX)
+-->
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  
+  // Configuração básica
+  gtag('config', 'GA_MEASUREMENT_ID', {
+    'page_path': window.location.pathname,
+    'page_title': document.title
+  });
+
+  /**
+   * Rastreamento de Eventos
+   * Use essas funções para rastrear ações do usuário
+   */
+
+  // Rastrear cliques em CTA
+  function trackCTAClick(buttonName) {
+    gtag('event', 'cta_click', {
+      'event_category': 'engagement',
+      'event_label': buttonName
+    });
+  }
+
+  // Rastrear envio de formulário
+  function trackFormSubmit(formName) {
+    gtag('event', 'form_submit', {
+      'event_category': 'engagement',
+      'event_label': formName
+    });
+  }
+
+  // Rastrear scroll para seção
+  function trackSectionView(sectionName) {
+    gtag('event', 'section_view', {
+      'event_category': 'engagement',
+      'event_label': sectionName
+    });
+  }
+
+  // Rastrear clique em link externo
+  function trackExternalLink(url) {
+    gtag('event', 'external_link', {
+      'event_category': 'engagement',
+      'event_label': url
+    });
+  }
+
+  // Rastrear clique em rede social
+  function trackSocialClick(platform) {
+    gtag('event', 'social_engagement', {
+      'event_category': 'social',
+      'event_label': platform
+    });
+  }
+</script>
+
+<!-- 
+    IMPLEMENTAÇÃO NO index.html
+    ==========================
+    
+    1. Adicionar atributo data-gtag aos botões CTA:
+    <button class="btn btn-primary" onclick="trackCTAClick('Agendar Avaliação')">
+        Agende sua Avaliação
+    </button>
+    
+    2. Adicionar atributo data-gtag aos links de redes sociais:
+    <a href="https://facebook.com" onclick="trackSocialClick('Facebook')">
+        Facebook
+    </a>
+    
+    3. Rastrear envio de formulário em script.js:
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (validateForm(form)) {
+            trackFormSubmit('Contact Form');
+            submitForm(form);
+        }
+    });
+    
+    4. Rastrear visualização de seções com Intersection Observer:
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                trackSectionView(entry.target.id);
+            }
+        });
+    });
+-->
+
+<!-- 
+    EVENTOS RECOMENDADOS PARA RASTREAR
+    ====================================
+    
+    1. Form Submissions
+    2. CTA Clicks
+    3. Phone/Email Clicks
+    4. Social Links
+    5. Section Views (Scroll)
+    6. Download/File Access
+    7. Video Plays
+    8. Search
+    9. Signup/Registration
+    10. Goal Completions
+-->
+
+<!-- 
+    GDPR & PRIVACIDADE
+    ==================
+    
+    Se seu site está na UE, você precisa de consentimento.
+    
+    Adicione before gtag('config'):
+    
+    gtag('consent', 'default', {
+        'analytics_storage': 'denied'
+    });
+    
+    E quando o usuário concordar:
+    
+    gtag('consent', 'update', {
+        'analytics_storage': 'granted'
+    });
+-->
